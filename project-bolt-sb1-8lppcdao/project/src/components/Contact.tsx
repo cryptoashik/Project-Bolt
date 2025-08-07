@@ -31,19 +31,19 @@ const Contact = () => {
     {
       icon: Mail,
       title: 'Email',
-      value: 'ashik@wordpressexpert.com',
-      link: 'mailto:ashik@wordpressexpert.com'
+      value: 'wpashikurrahman2025@gmail.com',
+      link: 'wpashikurrahman2025@gmail.com'
     },
     {
-      icon: Phone,
-      title: 'Phone',
-      value: '+1 (555) 123-4567',
-      link: 'tel:+15551234567'
+      icon: whatsapp,
+      title: 'whatsapp',
+      value: '+8801568229583',
+      link: 'tel:+8801568229583'
     },
     {
       icon: MapPin,
       title: 'Location',
-      value: 'New York, USA',
+      value: 'Rajshahi, Bangladesh',
       link: '#'
     }
   ];
